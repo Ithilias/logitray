@@ -19,7 +19,7 @@ tray-icon = "0.26"
 ureq = { version = "3.4", default-features = false, features = ["native-tls", "win-system-proxy"] }
 
 [target.'cfg(windows)'.dependencies]
-tauri-winrt-notification = "0.8"
+tauri-winrt-notification = "0.9"
 winreg = "0.56"
 
 [build-dependencies]
